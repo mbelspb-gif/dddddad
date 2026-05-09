@@ -1,1 +1,22 @@
-happ://crypt4/ZqY5feIbBP5h9+AhLDAeNKEKFv2aMBSV6FoWSVimnNz6RgV5LnifGqp/WLIGvJw0c6Y130+39crjMUrlrpNTE3x5YfB3MP9I1SPgTczvcVIlmYm6VMmGSWps3CL3Igybz5J2qhwtGEbHqfwWSwSbvAhCsfs10sM5MhB990pcxrkampleX0twchK3Des8DZ0/PJ6zt/sC2jhqaV2B60RBzo9pSQW31ZOxjnFWZZ4fGmXihRVoV3DInSpKuej1qwbUcVvxmdRIB8NfaMz8K6Ym7WrCDK7kfs7LzhDHzXC0pVRRcPnsnwo1IHuqABU5khnJni0szizsfrV3WjWrNDOvCzyBGVmsE2S4e9qaZi84sOlQ1/ApO16YY1o4ytJOCITm1b+SSTUSLbxJkjaSrXnsRRjKQt9N8UFWMJq2Ex1zxYAhILr+GOE0dbIpgrFC4pGL3eHmT5PjMISYMM+kK85wsRW1tmny/0AukruWODrP+ZauVKT2zi8IT5Apg4Ptz771dN1BQ09k3c7+RZ9yAKnr6zzOtnsJVX30N+Ddb9BdNnYqSfNdHnyhpwVQ4w3ZDalQd7/Ivn+Z7N76Kyr80WsYrJBBCDexjhucSHbRF8KahsQpZw23MT4xQExHIJvzXb+pt7YCdA/fmmCZpSTHLLP6fqkhE18nppAdj3sxyEj8s7o=
+#profile-update-interval: 1
+#profile-title: 🏳️ Swordware Только WI-FI
+#profile-web-page-url: https://t.me/swordware
+#support-url: https://t.me/luckyqwertysay
+#announce: 🌟 Только WI-FI 🚀 спонсор-iqoo_techp   👤 by @luckyqwertysay • 👥 tg @swordware🏳️ За свободный интернет!
+#subscription-userinfo: upload=0; download=0; total=0; expire=255556057600
+
+vless://00a31b83-d78a-4866-9124-bf80ab961501@isp2.myxavpn.com:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=isp2.myxavpn.com&fp=chrome&pbk=OCLtjVdRxsou3429LRfjkDYgiAPs24TSgSeFZpChCEw&sid=d67ec5a8fc40ebea#🇪🇸 Испания
+vless://00a31b83-d78a-4866-9124-bf80ab961501@fr03.myxavpn.com:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=fr03.myxavpn.com&fp=chrome&pbk=OCLtjVdRxsou3429LRfjkDYgiAPs24TSgSeFZpChCEw&sid=d67ec5a8fc40ebea#🇫🇷 Франция
+vless://00a31b83-d78a-4866-9124-bf80ab961501@fl03.myxavpn.com:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=fl03.myxavpn.com&fp=chrome&pbk=OCLtjVdRxsou3429LRfjkDYgiAPs24TSgSeFZpChCEw&sid=d67ec5a8fc40ebea#🇫🇮 Финляндия
+vless://00a31b83-d78a-4866-9124-bf80ab961501@vl01.myxavpn.com:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=vl01.myxavpn.com&fp=chrome&pbk=OCLtjVdRxsou3429LRfjkDYgiAPs24TSgSeFZpChCEw&sid=d67ec5a8fc40ebea#🇬🇧 Великобритания
+vless://00a31b83-d78a-4866-9124-bf80ab961501@nv02.myxavpn.com:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=nv02.myxavpn.com&fp=chrome&pbk=OCLtjVdRxsou3429LRfjkDYgiAPs24TSgSeFZpChCEw&sid=d67ec5a8fc40ebea#🇳🇴 Норвегия
+vless://00a31b83-d78a-4866-9124-bf80ab961501@ger02.myxavpn.com:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=ger02.myxavpn.com&fp=chrome&pbk=OCLtjVdRxsou3429LRfjkDYgiAPs24TSgSeFZpChCEw&sid=d67ec5a8fc40ebea#🇩🇪 Германия
+vless://00a31b83-d78a-4866-9124-bf80ab961501@hisnd01.myxavpn.com:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=hisnd01.myxavpn.com&fp=chrome&pbk=OCLtjVdRxsou3429LRfjkDYgiAPs24TSgSeFZpChCEw&sid=d67ec5a8fc40ebea#🇳🇱 Нидерланды
+vless://00a31b83-d78a-4866-9124-bf80ab961501@tur.myxavpn.com:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=tur.myxavpn.com&fp=chrome&pbk=OCLtjVdRxsou3429LRfjkDYgiAPs24TSgSeFZpChCEw&sid=d67ec5a8fc40ebea#🇹🇷 Турция
+vless://00a31b83-d78a-4866-9124-bf80ab961501@usa02.myxavpn.com:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=usa02.myxavpn.com&fp=chrome&pbk=OCLtjVdRxsou3429LRfjkDYgiAPs24TSgSeFZpChCEw&sid=d67ec5a8fc40ebea#🇺🇸 США
+vless://00a31b83-d78a-4866-9124-bf80ab961501@kor01.myxavpn.com:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=kor01.myxavpn.com&fp=chrome&pbk=OCLtjVdRxsou3429LRfjkDYgiAPs24TSgSeFZpChCEw&sid=d67ec5a8fc40ebea#🇰🇷 Южная Корея
+vless://00a31b83-d78a-4866-9124-bf80ab961501@ru10.myxavpn.com:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=ru10.myxavpn.com&fp=chrome&pbk=OCLtjVdRxsou3429LRfjkDYgiAPs24TSgSeFZpChCEw&sid=d67ec5a8fc40ebea#🇷🇺 Россия
+vless://00a31b83-d78a-4866-9124-bf80ab961501@ru09.myxavpn.com:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=ru09.myxavpn.com&fp=chrome&pbk=OCLtjVdRxsou3429LRfjkDYgiAPs24TSgSeFZpChCEw&sid=d67ec5a8fc40ebea#🇳🇱 Мост
+vless://00a31b83-d78a-4866-9124-bf80ab961501@nd07.myxavpn.com:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=nd07.myxavpn.com&fp=chrome&pbk=OCLtjVdRxsou3429LRfjkDYgiAPs24TSgSeFZpChCEw&sid=d67ec5a8fc40ebea#💎Gemini
+
+
